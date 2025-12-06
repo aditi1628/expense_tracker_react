@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+.add-container {
+    max-width: 450px;
+    margin: 40px auto;
+    padding: 25px; 
+    background: rgba(255,255,255,0.7);
+    backdrop-filter: blur(10px); 
+    border-radius: 16px; 
+    box-shadow: 0 4px 25px rgba(0,0,0,0.15); 
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    animation: fadeIn 0.4s ease-in-out;
+}
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.add-container h2 {
+    text-align: center;
+    color: #2c3e50; 
+    margin-bottom: 20px;
+    font-size: 22px; 
+    font-weight: 700;
+    border-bottom: 2px solid #f0f0f0; 
+    padding-bottom: 15px;
+}
+.add-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; 
+}
+.add-form input, .add-form select {
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #dcdcdc;
+    background: #fafafa;
+    font-size: 15px;
+    transition: all 0.2s ease-in-out;
+}
+.add-form input:focus, .add-form select:focus {
+    border-color: #4a90e2;
+    outline: none;
+    background: #fff;
+    box-shadow: 0 0 5px rgba(74, 144, 226, 0.4);
+}
+.add-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+.btn-primary {
+    padding: 10px 20px;
+    border: none;
+    background: #4a90e2;
+    color: white;
+    font-weight: 600;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+.btn-primary:hover {
+    background: #347dd1;
+}
+.btn-secondary {
+    padding: 10px 20px;
+    border: none;
+    background: #b0b0b0;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+.btn-secondary:hover {
+    background: #999;
+}
+
+@media (max-width: 480px) {
+    .add-container {
+        margin: 20px 10px;
+        padding: 20px;
+        border-radius: 0;
+        box-shadow: none;
+    }
+    .add-actions {
+        flex-direction: column;
+        gap: 10px;
+    }
+}

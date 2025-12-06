@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+}
+.login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--bg);
+  padding: 20px;
+  box-sizing: border-box;
+  position: relative;
+}
+.login-box {
+  width: 100%;
+  max-width: 380px;
+  background: var(--card-bg);
+  padding: 30px 40px;
+  border-radius: 15px;
+  box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.25);
+  text-align: center;
+  animation: fadeIn 0.5s ease-out;
+}
+@keyframes fadeIn {
+  from { 
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.login-box h2 {
+  margin-bottom: 30px;
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--text);
+}
+.login-box input {
+  width: 100%;
+  padding: 14px;
+  margin: 10px 0;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  font-size: 16px;
+  outline: none;
+  transition: all 0.3s ease;
+  color: var(--input-text);
+  background: var(--input-bg);
+  box-sizing: border-box;
+}
+.login-box input::placeholder {
+  color: #888;
+}
+.login-box input:focus {
+  border-color: #00B894;
+  box-shadow: 0px 0px 4px rgba(0, 184, 148, 0.3);
+}
+.login-box button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 20px;
+  background: #00B894;
+  border: none;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+.login-box button:hover {
+  background: #00A383;
+  box-shadow: 0px 4px 12px rgba(0, 184, 148, 0.2);
+}
+
+.login-box button:active {
+  background: #008B6F;
+  transform: translateY(1px);
+}
+.form-footer {
+  margin-top: 15px;
+  font-size: 14px;
+  color: var(--text);
+}
+
+.form-footer a {
+  color: #00B894;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.form-footer a:hover {
+  color: #00A383;
+  text-decoration: underline;
+}
+
+
+.login-toggle {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 24px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--text);         
+  transition: transform 0.2s ease;
+}
+
+.login-toggle:hover {
+  transform: scale(1.2);
+}
+
+@media (max-width: 480px) {
+  .login-box {
+      width: 100%;
+      padding: 25px 20px;
+      max-width: none;
+      margin: 0 10px;
+  }
+}

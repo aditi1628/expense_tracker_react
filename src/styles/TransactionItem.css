@@ -1,0 +1,53 @@
+/* Import Poppins font for consistency */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+.transaction-row td {
+    padding: 15px 18px; /* Increased padding */
+    vertical-align: middle;
+    /* Lighter border for a cleaner look */
+    border-bottom: 1px solid #f0f0f0; 
+    text-align: left;
+    font-size: 1em; /* Slightly larger text */
+    color: #34495e; /* Darker text for readability */
+    font-family: 'Poppins', sans-serif;
+}
+
+.transaction-row td:first-child {
+    text-align: center;
+    width: 60px; /* Adjusted width */
+}
+
+/* Hover effect for the entire row */
+.transaction-row:hover {
+    /* Very subtle light background on hover */
+    background-color: #fafafa; 
+    transition: background-color 0.2s ease;
+}
+
+/* Income amount styling */
+.amount-income {
+    /* Use the specified darker green shade for strong visibility */
+    color: #185A4D; 
+    font-weight: 700;
+    text-align: right;
+    font-size: 1.05em;
+}
+
+/* Expense amount styling (using standard red for clarity) */
+.amount-expense {
+    color: #dc3545; /* Standard danger red */
+    font-weight: 700;
+    text-align: right;
+    font-size: 1.05em;
+}
+
+/* Date or description column (4th child) */
+.transaction-row td:nth-child(4) {
+    font-style: italic;
+    color: #95a5a6; /* Muted gray for secondary info */
+}
+
+/* Remove border from the last row for a clean table bottom */
+.transaction-row:last-child td {
+    border-bottom: none;
+}

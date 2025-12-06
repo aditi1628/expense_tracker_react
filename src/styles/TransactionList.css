@@ -1,0 +1,108 @@
+/* Styles for the full transaction list view */
+
+/* Import Poppins font for consistency */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+.history-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    /* Solid white background */
+    background-color: #ffffff;
+    border-radius: 12px; /* Consistent rounding */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+}
+
+.history-container h3 {
+    margin-bottom: 25px;
+    font-size: 2.2em; /* Slightly larger title */
+    font-weight: 700;
+    color: #2c3e50;
+    border-bottom: 2px solid #f0f0f0;
+    padding-bottom: 15px;
+}
+
+.history-container p {
+    font-size: 1.1em;
+    color: #7f8c8d;
+    padding: 20px;
+    border: 1px dashed #e0e0e0; /* Lighter dashed border */
+    border-radius: 8px;
+    margin-top: 20px;
+    background-color: #fcfcfc; /* Very light background for empty state */
+}
+
+.history-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    /* Ensure only vertical borders are visible via the transaction-row styles */
+}
+
+.history-table thead th {
+    /* Primary green shade for the header background */
+    background-color: #00B894; 
+    color: white;
+    padding: 15px 18px; /* Increased padding */
+    text-align: left;
+    font-weight: 600;
+    font-size: 1.05em;
+    letter-spacing: 0.5px;
+    border: none;
+    /* Give the header rounded corners only on top */
+    &:first-child {
+        border-top-left-radius: 8px;
+    }
+    &:last-child {
+        border-top-right-radius: 8px;
+    }
+}
+
+.history-table th:nth-child(1), .history-table td:nth-child(1) {
+    width: 60px;
+    text-align: center;
+}
+.history-table th:nth-child(5), .history-table td:nth-child(5) {
+    width: 140px; /* Slightly wider for the action/amount */
+    text-align: right;
+}
+
+.back-btn {
+    display: inline-block;
+    margin-top: 30px;
+    text-decoration: none;
+    /* Neutral gray color */
+    background-color: #7f8c8d; 
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 1em;
+    font-weight: 600;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: background-color 0.2s ease, transform 0.1s ease, box-shadow 0.2s ease;
+}
+
+.back-btn:hover {
+    /* Darker gray for hover */
+    background-color: #6c757d; 
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.back-btn:active {
+    transform: translateY(1px);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+@media (max-width: 900px) {
+    .history-container {
+        margin-left: 10px;
+        margin-right: 10px;
+        max-width: 100%;
+        padding: 20px;
+    }
+    .history-table thead th {
+        padding: 12px 10px;
+    }
+}
